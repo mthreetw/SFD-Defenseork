@@ -1,0 +1,3 @@
+# Core dependencies — install one or both depending on your provider
+google-genai>=0.8.0     # For PROVIDER="gemini"
+openai>=1.0.0            # For PROVIDER="openai"
